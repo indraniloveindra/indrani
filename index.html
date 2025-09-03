@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #1e1e2f;
+      color: #fff;
+      padding: 2rem 0;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+    nav {
+      margin-top: 1rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 500;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    h2 {
+      color: #1e1e2f;
+      margin-bottom: 1rem;
+    }
+    .skills ul, .projects ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .skills li, .projects li {
+      background: #fff;
+      padding: 1rem;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #1e1e2f;
+      color: #fff;
+    }
+    .contact a {
+      color: #1e90ff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jane Doe</h1>
+    <p>AI Developer | Machine Learning Engineer | Data Scientist</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I'm an AI Developer with a passion for building intelligent systems that solve real-world problems. 
+        I specialize in deep learning, computer vision, and natural language processing. 
+        I enjoy turning complex data into actionable insights and building scalable ML pipelines.
+      </p>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Python, TensorFlow, PyTorch</li>
+        <li>Natural Language Processing</li>
+        <li>Computer Vision</li>
+        <li>Data Science & Analytics</li>
+        <li>Model Deployment (Flask, FastAPI, Docker)</li>
+        <li>Cloud Platforms (AWS, GCP)</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>
+          <strong>Chatbot with NLP</strong><br>
+          Built a smart conversational agent using spaCy, BERT, and Flask.
+        </li>
+        <li>
+          <strong>AI Image Classifier</strong><br>
+          Developed a CNN model for multi-class image classification using PyTorch.
+        </li>
+        <li>
+          <strong>Stock Price Predictor</strong><br>
+          Created a time series forecasting model using LSTM networks.
+        </li>
+        <li>
+          <strong>Resume Screener AI</strong><br>
+          Designed an NLP-based system to screen and rank resumes automatically.
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:jane.ai.dev@example.com">jane.ai.dev@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/janedoe" target="_blank">github.com/janedoe</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/janedoe" target="_blank">linkedin.com/in/janedoe</a></p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Jane Doe. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
